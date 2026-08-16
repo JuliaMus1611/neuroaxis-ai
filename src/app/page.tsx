@@ -116,7 +116,7 @@ export default function Home() {
       Built with PyTorch and deployed with Gradio.
     </p>
     <a
-  href="https://huggingface.co/spaces/barabarafigofago/brain-tumor-segmentation"
+  href="https://huggingface.co/spaces/barabarafigofago/neuroaxis-brain-tumor-segmentation"
   target="_blank"
   rel="noopener noreferrer"
   className="mt-8 inline-flex px-6 py-3 bg-white text-black rounded-2xl font-semibold hover:scale-105 transition duration-300"
@@ -143,7 +143,7 @@ export default function Home() {
     using brain MRI scans and PyTorch workflows.
   </p>
   <a
-  href="https://huggingface.co/spaces/barabarafigofago/brain-mri-alzheimer-detection"
+  href="https://huggingface.co/spaces/barabarafigofago/neuroaxis-brain-mri-alzheimer-detection"
   target="_blank"
   rel="noopener noreferrer"
   className="mt-8 inline-flex px-6 py-3 bg-white text-black rounded-2xl font-semibold hover:scale-105 transition duration-300"
