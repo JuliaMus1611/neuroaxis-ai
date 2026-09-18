@@ -1,103 +1,21 @@
-"use client";
-
-import { useEffect } from "react";
-import gsap from "gsap";
+import Hero from "./Hero";
 
 export default function Home() {
-  useEffect(() => {
-  gsap.from(".hero-title", {
-    opacity: 0,
-    y: -80,
-    duration: 1.5,
-    ease: "power3.out",
-  });
-
-  gsap.from(".hero-subtitle", {
-    opacity: 0,
-    y: -40,
-    duration: 1.5,
-    delay: 0.3,
-    ease: "power3.out",
-  });
-
-  gsap.from(".hero-buttons", {
-    opacity: 0,
-    y: 40,
-    duration: 1.5,
-    delay: 0.6,
-    ease: "power3.out",
-  });
-
-}, []);
   return (
-    
-    <main className="min-h-screen bg-black text-white overflow-hidden relative flex items-center justify-center">
-      <video
-  autoPlay
-  muted
-  loop
-  playsInline
-  className="absolute inset-0 w-full h-full object-cover opacity-65 rotate-90 scale-70"
->
-  <source src="/videos/324831.mp4" type="video/mp4" />
-</video>
-
-<div className="absolute inset-0 bg-black/60" />
-
-      {/* Glow background */}
-      <div className="absolute w-[500px] h-[500px] bg-cyan-500/30 blur-3xl rounded-full top-[-100px] left-[-100px]" />
-       <div className="absolute w-[500px] h-[500px] bg-violet-500/15 blur-3xl rounded-full top-[-100px] right-[-100px]" />
-
-      <div className="absolute w-[400px] h-[400px] bg-emerald-500/20 blur-3xl rounded-full bottom-[-100px] right-[-100px]" />
-      
-
-      {/* Content */}
-      <div className="relative z-10 text-center px-6 pt-30">
-
-        <p className="hero-subtitle uppercase tracking-[0.3em] text-sm text-cyan-400 mb-6">
-          Neurotechnology • Artificial Intelligence
-        </p>
-
-        <h1 className="hero-title text-7xl md:text-8xl font-bold tracking-wide">
-          NEUROAXIS AI
-        </h1>
-
-        <p className="mt-8 text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
-          Building futuristic machine learning systems, medical AI tools,
-          predictive analytics and next-generation neurotech experiences.
-        </p>
-
-        <div className="hero-buttons mt-12 flex flex-wrap gap-4 justify-center">
-
-          <a
-  href="#projects"
-  className="px-8 py-4 bg-white text-black rounded-2xl font-semibold hover:scale-105 transition duration-300"
->
-  View Projects
-</a>
-
-          <a
-  href="#about"
-  className="px-8 py-4 border border-gray-700 rounded-2xl hover:bg-white hover:text-black transition duration-300"
->
-  About Me
-</a>
-
-          <a
-  href="#contact"
-  className="px-8 py-4 border border-gray-700 rounded-2xl hover:bg-white hover:text-black transition duration-300"
->
-  Contact
-</a>
-
-        </div>
+    <>
+      <a href="#projects" className="skip-link">Skip to projects</a>
+      <header className="site-header">
+        <a href="#top" className="brand" aria-label="Neuroaxis AI home">NEUROAXIS <small>AI</small></a>
+        <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a><a className="nav-contact" href="#contact">Let&apos;s connect <span aria-hidden="true">↗</span></a></nav>
+      </header>
+      <main>
+        <Hero />
+        <div className="content-sections">
 <section
   id="projects"
   className="scroll-mt-32 mt-20 max-w-6xl mx-auto px-6"
 >
-  <h2 className="text-5xl md:text-6xl font-bold text-center mb-20">
-    Featured Projects
-  </h2>
+  <div className="section-heading"><div><p className="eyebrow">01 / APPLIED INTELLIGENCE</p><h2>Featured Projects<span style={{ color: "#a48abd" }}>.</span></h2></div><p>From medical images to meaningful insights.<br />Explore five applications of healthcare AI.</p></div>
   <div className="grid md:grid-cols-2 gap-8">
     {/* NOWY KAFELEK */}
 
@@ -326,9 +244,9 @@ export default function Home() {
     </div>
   </div>
 </section>
-
-      </div>
-      
-    </main>
+        </div>
+      </main>
+      <footer className="site-footer"><span>NEUROAXIS AI</span><span>ENGINEERING INTELLIGENCE FOR HEALTHCARE.</span><a href="#top">BACK TO TOP ↑</a></footer>
+    </>
   );
 }
