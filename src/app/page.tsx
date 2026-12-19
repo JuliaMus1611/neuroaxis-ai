@@ -15,8 +15,23 @@ export default function Home() {
   id="projects"
   className="scroll-mt-32 mt-20 max-w-6xl mx-auto px-6"
 >
-  <div className="section-heading"><div><p className="eyebrow">01 / APPLIED INTELLIGENCE</p><h2>Featured Projects<span style={{ color: "#a48abd" }}>.</span></h2></div><p>From medical images to meaningful insights.<br />Explore five applications of healthcare AI.</p></div>
+  <div className="section-heading"><div><p className="eyebrow">01 / APPLIED INTELLIGENCE</p><h2>Featured Projects<span style={{ color: "#a48abd" }}>.</span></h2></div><p>Medical imaging and glucose forecasting.<br />Explore six applications of healthcare AI.</p></div>
   <div className="grid md:grid-cols-2 gap-8">
+    <div>
+      <p className="hero-subtitle uppercase">Completed · Glucose forecasting</p>
+      <h3 className="mb-4">GlucoCare AI</h3>
+      <p>Two LightGBM models use six glucose readings taken five minutes apart to forecast glucose and estimate the risk of a new hypoglycemic episode.</p>
+      <div className="my-5 border-y border-white/10 py-4 text-sm leading-6 text-zinc-300">
+        <p className="mb-2 text-xs text-purple-200">Retrospective test results</p>
+        <p><strong>REG · 30-minute forecast</strong><br />MAE 15.86 mg/dL · RMSE 22.89 mg/dL</p>
+        <p className="mt-2"><strong>HIPO · Episode recall</strong><br />82.16% at 5–30 min · 46.67% at 15–30 min before onset</p>
+      </div>
+      <p className="text-sm leading-6 text-zinc-400">The demo replays precomputed predictions for synthetic scenarios. For non-commercial research and education only. Not clinically validated.</p>
+      <div className="flex flex-wrap gap-x-7">
+        <a className="inline-flex" href="https://juliamus1611.github.io/GlucoCareAI/" target="_blank" rel="noopener noreferrer">Interactive Demo</a>
+        <a className="inline-flex" href="https://github.com/JuliaMus1611/GlucoCareAI" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
     {/* NOWY KAFELEK */}
 
   <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-purple-500/20 to-pink-500/20 p-10 backdrop-blur-sm hover:scale-[1.02] transition duration-300">

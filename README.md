@@ -41,4 +41,4 @@ The hero lives in `src/app/Hero.tsx`, with responsive styles in `src/app/globals
 Replace `public/images/neuroaxis-robot.png` to change the artwork without editing the component.
 Use a transparent or black-background PNG with the same 1356:1148 composition to keep the neural highlights aligned. Next.js serves responsive optimized image sizes.
 Animations use CSS transforms and a requestAnimationFrame-throttled pointer/scroll handler; reduced-motion preferences disable movement. No 3D dependency is needed.
-All five original portfolio projects and contact links are preserved in `src/app/page.tsx`.
+The six portfolio projects and contact links are listed in `src/app/page.tsx`.
